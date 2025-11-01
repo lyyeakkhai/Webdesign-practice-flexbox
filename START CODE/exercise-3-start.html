@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home-page</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            width: 100%;
+            gap: 1rem;
+
+        }
+        header {
+            background: #1e90ff;
+            box-shadow: 0 4px 10px #0077ea;
+            padding: 1rem;
+            border-radius: 0.5rem;
+
+        }
+        .main-container {
+            display: flex;
+            gap: 1rem;
+            flex-grow:1;
+
+        }
+        .main {
+            background: #3cb371;
+            box-shadow: 0 4px 10px #2f8d59;
+            padding: 1rem;
+            flex-wrap: wrap;
+            flex-grow: 1;
+            border-radius: 0.5rem;
+        }
+        .main-item {
+            padding: 1rem 0;
+        }
+        .container-item {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .item {
+            background: #2f8d59;
+            box-shadow: 0 4px 10px #226741;
+            padding: 1rem;
+            border-radius: 0.5rem;
+
+        }
+        .sidebar {
+            background: #ff6347;
+            box-shadow: 0 4px 10px #e02200;
+            padding: 1rem;
+            border-radius: 0.5rem;
+        }
+        footer {
+            background: #4169e1;
+            box-shadow: 0 4px 10px #1d44b8;
+            padding: 1rem;
+            border-radius: 0.5rem;
+        }
+        @media (max-width: 700px) {
+            .main-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            header
+        </header>
+
+        <main class="main-container">
+            <section class="main">
+                <div class = "main-item" > main </div>
+                <div class="container-item">
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                </div>
+
+            </section>
+            <section class="sidebar">
+                sidebar
+            </section>
+        </main>
+        <footer >
+            footer
+        </footer>
+    </div>
+</body>
+</html>
